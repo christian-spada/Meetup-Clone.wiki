@@ -6,7 +6,6 @@ store = {
       [groupId]: {
         groupData,
       },
-      optionalOrderedList: [],
     },
     singleGroup: {
       groupData,
